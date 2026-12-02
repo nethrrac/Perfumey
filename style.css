@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+li,h1,ul{
+    display: inline;
+}
+ul{
+    margin-left: 60%;
+}
+li{
+    color: gray;
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+}
+input{
+    width: 60%;
+    padding: 15px;
+}
+.searchbar{
+    padding: 55px;
+    text-align: center;
+
+}
+.smallicon{
+    width: 220px;
+    height: 220px;
+    object-fit:cover;
+}
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    width: 220px;
+    display: inline-block;
+}
+.products{
+    text-align: center;
+}
+.box:hover{
+    background-color: black;
+    color: white;
+}
+h1{
+    text-align: center;
+    display: block;
+    padding-top: 20px;
+}
+.About{
+    text-align: center;
+    border-left: 50px;
+    border-right: 50px;
+    padding: 50px;
+}
+.Contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.size{
+    text-align: center;
+    width: 20px;
+    height: 20px;
+}
+.s2{
+     text-align: center;
+    width: 20px;
+    height: 20px;
+}
+.s3{
+     text-align: center;
+    width: 20px;
+    height: 20px;
+}
